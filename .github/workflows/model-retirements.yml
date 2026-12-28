@@ -1,0 +1,25 @@
+name: model-retirements
+on:
+  schedule:
+    - cron: "40 9 * * *"
+  workflow_dispatch:
+    inputs:
+      days:
+        description: How many days back to look, 1 to 30
+        default: "7"
+permissions: {}
+jobs:
+  watch:
+    # The schedule runs in your copy, not in the template itself.
+    if: github.event_name != 'schedule' || github.repository != 'changedon/model-retirement-alert'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      issues: write
+    steps:
+      - uses: changedon/changedon@5a37a5a8f413e9fe4a31911fd213bd2d4138e875 # v1
+        with:
+          # Keep the providers you call: OpenAI, Claude, Gemini on Google Cloud.
+          source: ia-retraits-modeles-openai, ia-retraits-modeles-claude, ia-google-cloud-retraits
+          # Two days on schedule: a late run misses nothing, and an issue is never opened twice.
+          days: ${{ inputs.days || '2' }}
