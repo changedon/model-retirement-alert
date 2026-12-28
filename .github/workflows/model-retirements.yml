@@ -21,6 +21,6 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - uses: changedon/changedon@bc42e0a21eca0792559d20d340d8e952119c05b4 # v1.0.2
+      - uses: changedon/changedon@1d0e1d33b25d2f799fb9866eb494a4c7a0fbca78 # v1.0.1
         with:
           within: ${{ inputs.within || '180' }}
