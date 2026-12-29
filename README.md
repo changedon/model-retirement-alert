@@ -28,6 +28,6 @@ The lists: [OpenAI](https://changedon.com/ia-retraits-modeles-openai/), [Claude]
 
 ## Source
 
-The dates come from [changedon.com](https://changedon.com), which keeps every version of public registers and dates each change. Its calls need no API key and are limited to 1,000 per hour per IP address. The issue is opened by the [ChangedOn register watch](https://github.com/marketplace/actions/changedon-register-watch) action. Client, API description and other recipes: [changedon/changedon](https://github.com/changedon/changedon).
+The dates come from [changedon.com](https://changedon.com), which keeps every version of public registers and dates each change. Its calls need no API key and are limited to 1,000 per hour per IP address. The issue is opened by the [ChangedOn public facts](https://github.com/marketplace/actions/changedon-public-facts) action. Client, API description and other recipes: [changedon/changedon](https://github.com/changedon/changedon).
 
 MIT licence.
