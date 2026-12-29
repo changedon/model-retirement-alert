@@ -16,7 +16,7 @@ For a new repository, click **Use this template** and replace the `example` fold
 
 The schedule then runs every day at 09:40 UTC. An issue is never opened twice. GitHub pauses scheduled workflows after 60 days without activity in a public repository.
 
-What the action reads and what it leaves aside: [GitHub action](https://github.com/changedon/changedon#github-action).
+What the action reads and what it leaves aside: [GitHub action](https://github.com/changedon/changedon/blob/main/docs/action.md).
 
 ## The dates already published
 
